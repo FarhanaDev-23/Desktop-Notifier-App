@@ -1,0 +1,11 @@
+import tkinter as tk
+from tkinter import messagebox
+
+root = tk.Tk()
+root.withdraw()
+
+messagebox.showinfo("Mission Accomplished!", "Congratulations! You finished 101 days.")
+
+print("Success! 101-day Python course completed.")
+
+input("Press Enter to exit...")
